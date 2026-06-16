@@ -1,4 +1,9 @@
 {
+  "name": "mern-notes",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
   "dependencies": {
     "dotenv": "^17.4.2"
   }
